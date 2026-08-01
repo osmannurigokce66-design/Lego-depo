@@ -1,0 +1,31 @@
+name: Otomatik Depo Güncelleyici
+
+on:
+  schedule:
+    # Her gece 00:00 UTC'de otomatik çalışır
+    - cron: '0 0 * * *'
+  workflow_dispatch: # İstediğinde elle de çalıştırabilmen için
+
+jobs:
+  update-depo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Depoyu Klonla
+        uses: actions/checkout@v3
+
+      - name: Python Kur
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.x'
+
+      - name: Güncelleme Kodunu Çalıştır
+        run: python update_depo.py
+
+      - name: Değişiklikleri GitHub'a Kaydet
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+          git add depo.json
+          git commit -m "Automated daily depo update" || exit 0
+          git push
+          

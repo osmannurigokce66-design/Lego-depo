@@ -1,36 +1,42 @@
-{
-  "vitrin": [
-    { "id": 1, "name": "McLaren Senna GTR", "setNum": "42123", "category": "Technic", "price": 1800, "pieces": 830, "age": "9+", "img": "https://cdn.rebrickable.com/media/sets/42123-1.jpg", "desc": "V8 motorlu ve yukarı açılan kapılı yarış otomobili." },
-    { "id": 2, "name": "Bugatti Chiron", "setNum": "42083", "category": "Technic", "price": 16500, "pieces": 3599, "age": "18+", "img": "https://cdn.rebrickable.com/media/sets/42083-1.jpg", "desc": "1:8 ölçekli ikonik süper spor otomobil." },
-    { "id": 3, "name": "LEGO Titanic", "setNum": "10294", "category": "Icons", "price": 28000, "pieces": 9090, "age": "18+", "img": "https://cdn.rebrickable.com/media/sets/10294-1.jpg", "desc": "1:200 ölçekli devasa Titanic maketi." },
-    { "id": 4, "name": "Millennium Falcon UCS", "setNum": "75192", "category": "Star Wars", "price": 24000, "pieces": 7541, "age": "18+", "img": "https://cdn.rebrickable.com/media/sets/75192-1.jpg", "desc": "Star Wars evreninin efsanevi gemisi." },
-    { "id": 5, "name": "Porsche 963", "setNum": "76916", "category": "Speed Champions", "price": 850, "pieces": 280, "age": "9+", "img": "https://cdn.rebrickable.com/media/sets/76916-1.jpg", "desc": "Le Mans yarış arabası." },
-    { "id": 6, "name": "Özgürlük Heykeli", "setNum": "21042", "category": "Architecture", "price": 4200, "pieces": 1685, "age": "18+", "img": "https://cdn.rebrickable.com/media/sets/21042-1.jpg", "desc": "Mimari koleksiyon heykeli." },
-    { "id": 7, "name": "Lamborghini Sián FKP 37", "setNum": "42115", "category": "Technic", "price": 15500, "pieces": 3696, "age": "18+", "img": "https://cdn.rebrickable.com/media/sets/42115-1.jpg", "desc": "Fıstık yeşili koleksiyon otomobili." },
-    { "id": 8, "name": "Hogwarts Castle", "setNum": "71043", "category": "Harry Potter", "price": 17500, "pieces": 6020, "age": "18+", "img": "https://cdn.rebrickable.com/media/sets/71043-1.jpg", "desc": "Detaylı büyücülük okulu maketi." },
-    { "id": 9, "name": "Bonsai Tree", "setNum": "10281", "category": "Icons", "price": 1850, "pieces": 878, "age": "18+", "img": "https://cdn.rebrickable.com/media/sets/10281-1.jpg", "desc": "Botanik koleksiyon Bonsai ağacı." },
-    { "id": 10, "name": "Ford Mustang Shelby GT500", "setNum": "42138", "category": "Technic", "price": 1950, "pieces": 544, "age": "9+", "img": "https://cdn.rebrickable.com/media/sets/42138-1.jpg", "desc": "Çek-bırak yarış arabası." }
-  ],
-  "tum_depo": [
-    { "id": 1, "name": "McLaren Senna GTR", "setNum": "42123", "category": "Technic", "price": 1800, "pieces": 830, "age": "9+", "img": "https://cdn.rebrickable.com/media/sets/42123-1.jpg", "desc": "V8 motorlu ve yukarı açılan kapılı yarış otomobili." },
-    { "id": 2, "name": "Bugatti Chiron", "setNum": "42083", "category": "Technic", "price": 16500, "pieces": 3599, "age": "18+", "img": "https://cdn.rebrickable.com/media/sets/42083-1.jpg", "desc": "1:8 ölçekli ikonik süper spor otomobil." },
-    { "id": 3, "name": "LEGO Titanic", "setNum": "10294", "category": "Icons", "price": 28000, "pieces": 9090, "age": "18+", "img": "https://cdn.rebrickable.com/media/sets/10294-1.jpg", "desc": "1:200 ölçekli devasa Titanic maketi." },
-    { "id": 4, "name": "Millennium Falcon UCS", "setNum": "75192", "category": "Star Wars", "price": 24000, "pieces": 7541, "age": "18+", "img": "https://cdn.rebrickable.com/media/sets/75192-1.jpg", "desc": "Star Wars evreninin efsanevi gemisi." },
-    { "id": 5, "name": "Porsche 963", "setNum": "76916", "category": "Speed Champions", "price": 850, "pieces": 280, "age": "9+", "img": "https://cdn.rebrickable.com/media/sets/76916-1.jpg", "desc": "Le Mans yarış arabası." },
-    { "id": 6, "name": "Özgürlük Heykeli", "setNum": "21042", "category": "Architecture", "price": 4200, "pieces": 1685, "age": "18+", "img": "https://cdn.rebrickable.com/media/sets/21042-1.jpg", "desc": "Mimari koleksiyon heykeli." },
-    { "id": 7, "name": "Lamborghini Sián FKP 37", "setNum": "42115", "category": "Technic", "price": 15500, "pieces": 3696, "age": "18+", "img": "https://cdn.rebrickable.com/media/sets/42115-1.jpg", "desc": "Fıstık yeşili koleksiyon otomobili." },
-    { "id": 8, "name": "Hogwarts Castle", "setNum": "71043", "category": "Harry Potter", "price": 17500, "pieces": 6020, "age": "18+", "img": "https://cdn.rebrickable.com/media/sets/71043-1.jpg", "desc": "Detaylı büyücülük okulu maketi." },
-    { "id": 9, "name": "Bonsai Tree", "setNum": "10281", "category": "Icons", "price": 1850, "pieces": 878, "age": "18+", "img": "https://cdn.rebrickable.com/media/sets/10281-1.jpg", "desc": "Botanik koleksiyon Bonsai ağacı." },
-    { "id": 10, "name": "Ford Mustang Shelby GT500", "setNum": "42138", "category": "Technic", "price": 1950, "pieces": 544, "age": "9+", "img": "https://cdn.rebrickable.com/media/sets/42138-1.jpg", "desc": "Çek-bırak yarış arabası." },
-    { "id": 11, "name": "Ferrari Daytona SP3", "setNum": "42143", "category": "Technic", "price": 17800, "pieces": 3778, "age": "18+", "img": "https://cdn.rebrickable.com/media/sets/42143-1.jpg", "desc": "1:8 ölçekli kırmızı efsane Ferrari." },
-    { "id": 12, "name": "Jeep Wrangler", "setNum": "42122", "category": "Technic", "price": 1600, "pieces": 665, "age": "9+", "img": "https://cdn.rebrickable.com/media/sets/42122-1.jpg", "desc": "Gerçekçi süspansiyonlu arazi aracı." },
-    { "id": 13, "name": "Tac Mahal", "setNum": "21056", "category": "Architecture", "price": 4600, "pieces": 2022, "age": "18+", "img": "https://cdn.rebrickable.com/media/sets/21056-1.jpg", "desc": "Hindistan'ın dünyaca ünlü mimari harikası." },
-    { "id": 14, "name": "X-Wing Starfighter", "setNum": "75355", "category": "Star Wars", "price": 8500, "pieces": 1949, "age": "18+", "img": "https://cdn.rebrickable.com/media/sets/75355-1.jpg", "desc": "Asi Birliği'nin efsanevi savaş gemisi." },
-    { "id": 15, "name": "Darth Vader Kaskı", "setNum": "75304", "category": "Star Wars", "price": 2200, "pieces": 834, "age": "18+", "img": "https://cdn.rebrickable.com/media/sets/75304-1.jpg", "desc": "Koleksiyonluk kask sergileme maketi." },
-    { "id": 16, "name": "Nissan GT-R Nismo", "setNum": "76896", "category": "Speed Champions", "price": 950, "pieces": 298, "age": "6+", "img": "https://cdn.rebrickable.com/media/sets/76896-1.jpg", "desc": "Efsanevi Japon yarış otomobili." },
-    { "id": 17, "name": "Kutup Keşif Gemisi", "setNum": "60368", "category": "City", "price": 5400, "pieces": 815, "age": "7+", "img": "https://cdn.rebrickable.com/media/sets/60368-1.jpg", "desc": "Suda yüzebilen büyük araştırma gemisi." },
-    { "id": 18, "name": "Batmobile Tumbler", "setNum": "76240", "category": "DC Batman", "price": 9200, "pieces": 2049, "age": "18+", "img": "https://cdn.rebrickable.com/media/sets/76240-1.jpg", "desc": "Kara Şövalye üçlemesindeki ikonik zırhlı araç." },
-    { "id": 19, "name": "Orkide (Orchid)", "setNum": "10311", "category": "Icons", "price": 1850, "pieces": 608, "age": "18+", "img": "https://cdn.rebrickable.com/media/sets/10311-1.jpg", "desc": "Zarif botanik orkide çiçeği maketi." },
-    { "id": 20, "name": "BMW M 1000 RR", "setNum": "42130", "category": "Technic", "price": 8900, "pieces": 1920, "age": "18+", "img": "https://cdn.rebrickable.com/media/sets/42130-1.jpg", "desc": "1:5 ölçekli devasa yarış motosikleti." }
-  ]
+import json
+import os
+
+# 1. Mevcut depo.json dosyasını oku (Eski verileri kaybetmemek için)
+depo_file = "depo.json"
+
+eski_depo = []
+if os.path.exists(depo_file):
+    try:
+        with open(depo_file, "r", encoding="utf-8") as f:
+            mevcut_data = json.load(f)
+            # Daha önceki tüm depoyu hafızaya alıyoruz
+            eski_depo = mevcut_data.get("tum_depo", [])
+    except Exception as e:
+        print(f"Eski depo okunurken hata oluştu: {e}")
+
+# 2. Botun internetten/sistemden YENİ bulduğu güncel LEGO setleri (Yeni Tarama Sonucu)
+# Bot her çalıştığında bu listeyi yeni taradığı setlerle dolduracak
+yeni_taranan_legos = [
+    { "id": 101, "name": "Peugeot 9X8 24h Le Mans Hybrid", "setNum": "42156", "category": "Technic", "price": 4200, "pieces": 1775, "age": "18+", "img": "https://cdn.rebrickable.com/media/sets/42156-1.jpg", "desc": "Hibrit hiper araba maketi." },
+    { "id": 102, "name": "Yamaha MT-10 SP", "setNum": "42159", "category": "Technic", "price": 5800, "pieces": 1478, "age": "18+", "img": "https://cdn.rebrickable.com/media/sets/42159-1.jpg", "desc": "Detaylı şanzımanlı hiper çıplak motosiklet." },
+    { "id": 103, "name": "Lotus Evija", "setNum": "76907", "category": "Speed Champions", "price": 850, "pieces": 247, "age": "8+", "img": "https://cdn.rebrickable.com/media/sets/76907-1.jpg", "desc": "Elektrikli hiper otomobil." },
+    { "id": 104, "name": "Concorde Uçağı", "setNum": "10318", "category": "Icons", "price": 7200, "pieces": 2083, "age": "18+", "img": "https://cdn.rebrickable.com/media/sets/10318-1.jpg", "desc": "Efsanevi süpersonik yolcu uçağı." }
+]
+
+# 3. YENİ VİTRİN: Sadece son taranan yeni setler vitrin olur!
+yeni_vitrin = yeni_taranan_legos
+
+# 4. TÜM DEPO (ARŞİV): Yeni tarananları eski deponun başına ekle (Çakışan id'leri engelle)
+mevcut_id_ler = {item['id'] for item in yeni_taranan_legos}
+birlesik_depo = yeni_taranan_legos + [item for item in eski_depo if item['id'] not in mevcut_id_ler]
+
+# 5. Güncellenmiş veriyi depo.json olarak kaydet
+depo_data = {
+    "vitrin": yeni_vitrin,
+    "tum_depo": birlesik_depo
 }
+
+with open(depo_file, "w", encoding="utf-8") as f:
+    json.dump(depo_data, f, ensure_ascii=False, indent=2)
+
+print("✅ Depo başarıyla güncellendi! Yeniler vitrine eklendi, eskiler depoya devredildi.")

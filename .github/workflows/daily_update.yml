@@ -4,7 +4,6 @@ on:
   schedule:
     # Her gece 00:00 UTC'de otomatik çalışır
     - cron: '0 0 * * *'
-  workflow_dispatch: # İstediğinde elle de çalıştırabilmen için
 
 jobs:
   update-depo:
